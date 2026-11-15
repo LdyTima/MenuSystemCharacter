@@ -1,0 +1,23 @@
+# UE 资源为二进制，禁止任何换行/编码转换（Windows 上 core.autocrlf=true 时尤其重要）
+*.uasset binary
+*.umap binary
+*.uexp binary
+*.ubulk binary
+*.uptnl binary
+*.ufont binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.bmp binary
+*.tga binary
+*.ico binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary
+*.dll binary
+*.exe binary
+*.pdb binary
+*.lib binary
+*.obj binary

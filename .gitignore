@@ -1,0 +1,61 @@
+# ---------------------------------------------------------------------------
+# Unreal Engine 5 生成物与本地缓存（不纳入版本控制）
+# ---------------------------------------------------------------------------
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+Build/
+.vs/
+.vscode/
+.idea/
+EncTempFolder/
+
+# 插件内的编译产物（插件源码与 Content 仍需保留）
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+Plugins/*/Saved/
+
+# Visual Studio / 编译器临时文件
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.sln.DotSettings.user
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.opendb
+*.pdb
+*.obj
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.tlog
+*.log
+*.response
+*.lc
+*.lc.json
+*.patch_0.*
+
+# ---------------------------------------------------------------------------
+# UE 第三人称模板自带素材：体积约 1 GB，可从引擎模板重新获取
+# 自定义内容（Content/ThirdPerson、Content/__ExternalActors__、
+# Plugins/*/Content）均已保留
+# ---------------------------------------------------------------------------
+Content/StarterContent/
+Content/Characters/
+Content/Collections/
+Content/Developers/
+
+# ---------------------------------------------------------------------------
+# 其他
+# ---------------------------------------------------------------------------
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
